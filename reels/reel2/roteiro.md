@@ -54,3 +54,6 @@ Comente DESCANSO se você também sente culpa quando para.
 38,5 s. Textos da primeira animação em tela dividida ("Você parou. A cabeça, não.", VOCÊ / SUA CABEÇA, "Faça comigo, agora."). Na fase inspire: anel dourado que enche em 4 s, 4 marcas que acendem a cada segundo, número que salta e ondas de ar entrando. Segure e solte sem alteração.
 
 CTA final (aprovado, versão C): Comente DESCANSO se você também sente culpa quando para.
+
+## STATUS
+APROVADO (2026-12-09): reel2c-tela-dividida.mp4 é a versão final do Reel 2. A e B ficam como alternativas.
