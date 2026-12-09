@@ -11,7 +11,7 @@ Rascunho para aprovação · 2026-12-09 · sem rosto
 | 11,6 a 15,2 s | "Descanso com culpa não descansa." |
 | 15,2 a 19 s | "Não é falta de disciplina. É um padrão aprendido: só pode parar quem já terminou tudo." |
 | 19 a 34,4 s | "Hoje, antes de levantar:" Personagem respira em tempo real: inspire 4, segure 4, solte 6, com contagem na tela. Fecha com "Três vezes." |
-| 34,4 a 38,5 s | "Comente DESCANSO e me conte qual tarefa grita mais alto quando você para." + assinatura |
+| 34,4 a 38,5 s | "Comente DESCANSO se você também sente culpa quando para." + assinatura |
 
 ## Versão estática anterior (6 cenas)
 
@@ -43,7 +43,7 @@ E nunca termina.
 
 Para hoje: antes de levantar do sofá, inspire em 4, segure em 4, solte em 6. Três vezes. Só isso.
 
-Comente DESCANSO e me conte qual tarefa grita mais alto quando você para.
+Comente DESCANSO se você também sente culpa quando para.
 
 #culpa #descanso #saudeemocional #autoconhecimento #padroesemocionais #mulheres40mais #cansacomental #mudancanapratica #metodoprisma #monicarios
 
@@ -52,3 +52,5 @@ Comente DESCANSO e me conte qual tarefa grita mais alto quando você para.
 
 ## Versão animada C (tela dividida original, inspire com tempo marcado) · reel2c-tela-dividida.mp4
 38,5 s. Textos da primeira animação em tela dividida ("Você parou. A cabeça, não.", VOCÊ / SUA CABEÇA, "Faça comigo, agora."). Na fase inspire: anel dourado que enche em 4 s, 4 marcas que acendem a cada segundo, número que salta e ondas de ar entrando. Segure e solte sem alteração.
+
+CTA final (aprovado, versão C): Comente DESCANSO se você também sente culpa quando para.
