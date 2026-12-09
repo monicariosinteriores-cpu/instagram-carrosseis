@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:DMS;src:url(fonts/fontsource-dm-serif-display-5.3.1/package/files/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:DMS;font-style:italic;src:url(fonts/fontsource-dm-serif-display-5.3.1/package/files/dm-serif-display-latin-400-italic.woff2)}
+@font-face{font-family:GAR;src:url(fonts/fontsource-eb-garamond-5.3.1/package/files/eb-garamond-latin-400-normal.woff2)}
+@font-face{font-family:GAR;font-weight:500;src:url(fonts/fontsource-eb-garamond-5.3.1/package/files/eb-garamond-latin-500-normal.woff2)}
+@font-face{font-family:GAR;font-style:italic;src:url(fonts/fontsource-eb-garamond-5.3.1/package/files/eb-garamond-latin-400-italic.woff2)}
+:root{--g:#173325;--c:#FAF9F4;--ink:#16241F;--au:#B8892E;--au2:#D2AE5A}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--g)}
+.abs{position:absolute}
+.full{position:absolute;inset:0}
+.h{font-family:DMS;line-height:1.06;letter-spacing:-1px}
+.h i{font-style:italic}
+.au i{color:var(--au)} .au2 i{color:var(--au2)}
+.b{font-family:GAR}
+.cap{font-family:GAR;font-weight:500;letter-spacing:10px;text-transform:uppercase;font-size:34px}
+.center{left:0;right:0;text-align:center;padding:0 90px}
+.arc{position:absolute;border-radius:50%;border:3px solid var(--au2);width:760px;height:760px}
+.item{position:absolute;left:110px;right:80px;height:96px;display:flex;align-items:center;gap:34px;font-family:GAR;font-size:54px;color:#F4F0E4}
+.box{width:46px;height:46px;border:3px solid var(--au2);border-radius:6px;flex:none}
+</style></head><body>
+
+<!-- HOOK (green) -->
+<div id="hook" class="full" style="background:var(--g)">
+  <div id="charH" class="abs" style="left:240px;top:1180px;width:600px;height:760px"></div>
+  <div id="hk1" class="abs center h" style="top:330px;font-size:150px;color:var(--c)">Você parou.</div>
+  <div id="hk2" class="abs center h au2" style="top:520px;font-size:150px;color:var(--c)"><i>A cabeça,</i><br><i>não.</i></div>
+</div>
+
+<!-- SPLIT -->
+<div id="split" class="full">
+  <div id="bot" class="abs" style="left:0;right:0;top:960px;height:960px;background:var(--g);overflow:hidden">
+    <div id="lab2" class="abs cap" style="left:110px;top:70px;color:var(--au2)">Sua cabeça</div>
+    <div id="cnt" class="abs b" style="right:90px;top:58px;font-size:46px;color:var(--au2);font-style:italic"></div>
+    <div id="list" class="abs" style="left:0;right:0;top:170px;bottom:40px;overflow:hidden"><div id="listin" class="abs" style="left:0;right:0;top:0"></div></div>
+  </div>
+  <div id="top" class="abs" style="left:0;right:0;top:0;height:960px;background:var(--c);overflow:hidden">
+    <div id="lab1" class="abs cap" style="left:110px;top:120px;color:var(--au)">Você</div>
+    <div id="act" class="abs" style="left:0;right:0;top:330px;height:420px"></div>
+  </div>
+  <div id="line" class="abs" style="top:958px;height:4px;background:var(--au2);left:540px;width:0"></div>
+</div>
+
+<!-- MESSAGE 1 (cream) -->
+<div id="m1" class="full" style="background:var(--c)">
+  <div id="m1a" class="abs center h" style="top:650px;font-size:128px;color:var(--ink)">Descanso com culpa</div>
+  <div id="m1b" class="abs center h au" style="top:1000px;font-size:150px;color:var(--ink)"><i>não descansa.</i></div>
+</div>
+
+<!-- MESSAGE 2 (green) -->
+<div id="m2" class="full" style="background:var(--g)">
+  <div id="m2a" class="abs center h" style="top:560px;font-size:112px;color:var(--c)">Não é falta de disciplina.</div>
+  <div id="m2b" class="abs center h au2" style="top:960px;font-size:112px;color:var(--c)">É um <i>padrão aprendido</i>: só pode parar quem já terminou tudo.</div>
+</div>
+
+<!-- BREATH (cream) -->
+<div id="br" class="full" style="background:var(--c)">
+  <div id="brt" class="abs center h au" style="top:200px;font-size:104px;color:var(--ink)">Faça <i>comigo</i>, agora.</div>
+  <div id="circ" class="abs" style="left:190px;top:420px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,#F3EAD3 0%,#EBDAB2 70%,#DEC48A 100%);border:4px solid var(--au)"></div>
+  <div id="charB" class="abs" style="left:190px;top:440px;width:700px;height:880px"></div>
+  <div id="brw" class="abs center h" style="top:1395px;font-size:100px;color:var(--ink)"></div>
+  <div id="brn" class="abs center h" style="top:1490px;font-size:150px;color:var(--au);font-style:italic"></div>
+  <div id="brs" class="abs center b" style="top:1700px;font-size:50px;color:var(--ink)">inspire em 4 · segure em 4 · solte em 6</div>
+  <div id="brr" class="abs center h au" style="top:1680px;font-size:72px;color:var(--ink);background:var(--c);padding-top:10px">Repita <i>três vezes</i>, antes de levantar.</div>
+</div>
+
+<!-- CTA (green) -->
+<div id="cta" class="full" style="background:var(--g)">
+  <div id="c1" class="abs center h" style="top:560px;font-size:110px;color:var(--c)">Comente</div>
+  <div id="c2" class="abs center h au2" style="top:690px;font-size:190px;color:var(--c)"><i>DESCANSO</i></div>
+  <div id="c3" class="abs center b" style="top:960px;font-size:62px;line-height:1.3;color:#EDE8DA">e me conte qual tarefa grita mais alto quando você para.</div>
+  <img id="logo" src="logo.png" class="abs" style="left:440px;top:1360px;width:200px">
+  <div id="sig" class="abs center b" style="top:1540px;font-size:40px;letter-spacing:6px;color:#D9D4C4">Mônica Rios · Método PRISMA®</div>
+</div>
+
+<!-- brand arcs on top -->
+<div class="arc" id="a1" style="right:-380px;top:-390px"></div>
+<div class="arc" id="a2" style="left:-390px;bottom:-390px"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function inn(el,t,t0,d=.5,dy=60){const k=eo(p(t,t0,t0+d));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`;}
+function show(el,on){el.style.display=on?'block':'none'}
+
+const actions=[["Deita no","<i>sofá.</i>",3.2],["Abre a","<i>série.</i>",6.0],["Fecha os","<i>olhos.</i>",8.6]];
+const act=$('act');
+actions.forEach((a,i)=>{const d=document.createElement('div');d.className='abs center h au';d.style.cssText='top:0;font-size:150px;color:var(--ink)';d.innerHTML=a[0]+'<br>'+a[1];d.id='ac'+i;act.appendChild(d)});
+const items=["responder aquele e-mail","a roupa na máquina","a mensagem sem resposta","o mercado de amanhã","a reunião de segunda","ligar para a mãe","o presente que falta","a planilha","a consulta remarcada","o que ela quis dizer","a louça","o relatório","as contas do mês","a festa da escola","o prazo de sexta","a academia","o grupo da família","a geladeira vazia"];
+// accelerating appearance times
+const times=[];let tt=3.6,gap=.75;for(let i=0;i<items.length;i++){times.push(tt);tt+=gap;gap=Math.max(.16,gap*.86)}
+const LI=$('listin');
+items.forEach((s,i)=>{const d=document.createElement('div');d.className='item';d.style.top=(i*104)+'px';d.innerHTML='<div class="box"></div><span>'+s+'</span>';LI.appendChild(d)});
+
+
+function makeChar(host,opts){
+ const st=opts.stroke,fill=opts.fill,hair=opts.hair;
+ host.innerHTML=`<svg viewBox="0 0 600 760" width="100%" height="100%" style="overflow:visible">
+ <g class="scrib" fill="none" stroke="${opts.accent}" stroke-width="6" stroke-linecap="round" opacity="0">
+   <path d="M230 40 c40 -60 120 -50 140 0 c20 50 -60 70 -90 30 c-30 -40 40 -80 80 -40 c30 30 -10 70 -40 50"/>
+ </g>
+ <g class="torso"><path d="M262 440 C190 450 110 480 85 580 L60 800 L540 800 L515 580 C490 480 410 450 338 440 Z" fill="${fill}" stroke="${st}" stroke-width="6" stroke-linejoin="round"/>
+   <path d="M250 448 Q300 520 350 448" fill="none" stroke="${st}" stroke-width="6" stroke-linecap="round"/>
+   <path d="M190 620 C230 600 270 610 300 640" fill="none" stroke="${st}" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
+ <g class="head">
+   <path d="M268 360 L262 445 M332 360 L338 445" stroke="${st}" stroke-width="6" stroke-linecap="round"/>
+   <circle cx="300" cy="110" r="52" fill="${hair}" stroke="${st}" stroke-width="6"/>
+   <ellipse cx="300" cy="250" rx="108" ry="132" fill="${fill}" stroke="${st}" stroke-width="6"/>
+   <path d="M192 250 C180 140 240 118 300 120 C370 118 425 150 408 250 C395 200 350 170 300 175 C250 172 205 195 192 250 Z" fill="${hair}" stroke="${st}" stroke-width="6" stroke-linejoin="round"/>
+   <g class="eyesC" fill="none" stroke="${st}" stroke-width="6" stroke-linecap="round"><path d="M240 262 q22 16 44 0"/><path d="M316 262 q22 16 44 0"/></g>
+   <g class="eyesO" fill="${st}" opacity="0"><circle cx="262" cy="262" r="9"/><circle cx="338" cy="262" r="9"/></g>
+   <path class="brow" d="M238 228 q24 -12 48 0 M314 228 q24 -12 48 0" fill="none" stroke="${st}" stroke-width="5" stroke-linecap="round" opacity="0"/>
+   <path d="M300 272 q-10 32 6 40" fill="none" stroke="${st}" stroke-width="5" stroke-linecap="round"/>
+   <path class="mouth" d="M278 340 q22 12 44 0" fill="none" stroke="${st}" stroke-width="6" stroke-linecap="round"/>
+ </g></svg>`;
+ return {torso:host.querySelector('.torso'),head:host.querySelector('.head'),scrib:host.querySelector('.scrib'),eC:host.querySelector('.eyesC'),eO:host.querySelector('.eyesO'),brow:host.querySelector('.brow'),mouth:host.querySelector('.mouth')};
+}
+const CB=makeChar($('charB'),{stroke:'#16241F',fill:'#FAF9F4',hair:'#B8892E',accent:'#B8892E'});
+const CHk=makeChar($('charH'),{stroke:'#D2AE5A',fill:'#173325',hair:'#D2AE5A',accent:'#D2AE5A'});
+CHk.eC.style.opacity=0;CHk.eO.style.opacity=1;CHk.brow.style.opacity=1;CHk.mouth.setAttribute('d','M282 342 q18 -8 36 0');
+function breathe(c,b){ // b 0..1 lung fullness
+ c.torso.style.transformOrigin='300px 800px';c.torso.style.transform=`scale(${1+0.035*b},${1+0.06*b})`;
+ c.head.style.transform=`translateY(${-26*b}px)`;}
+const T_SPLIT=2.6,T_M1=11.6,T_M2=15.2,T_BR=19.0,T_CTA=34.4,END=38.5;
+function render(t){
+  // scene visibility
+  show($('hook'),t<T_SPLIT+0.8);
+  show($('split'),t>=T_SPLIT&&t<T_M1+0.7);
+  show($('m1'),t>=T_M1&&t<T_M2+0.7);
+  show($('m2'),t>=T_M2&&t<T_BR+0.7);
+  show($('br'),t>=T_BR&&t<T_CTA+0.7);
+  show($('cta'),t>=T_CTA);
+  // arcs slow drift
+  $('a1').style.transform=`rotate(${t*3}deg) scale(${1+0.03*Math.sin(t)})`;
+  $('a2').style.transform=`rotate(${-t*3}deg) scale(${1+0.03*Math.cos(t)})`;
+
+  // HOOK
+  inn($('hk1'),t,0.1,.5,80);
+  const k2=back(p(t,1.0,1.5));$('hk2').style.opacity=p(t,1.0,1.2);$('hk2').style.transform=`scale(${0.6+0.4*k2})`;
+
+  inn($('charH'),t,0.3,.6,120);
+  CHk.scrib.style.opacity=p(t,1.0,1.3);CHk.scrib.style.transformOrigin='300px 40px';CHk.scrib.style.transform=`rotate(${t*240}deg) scale(${1+.15*Math.sin(t*9)})`;
+  CHk.head.style.transform=`translateX(${Math.sin(t*14)*4*p(t,1,1.3)}px)`;breathe(CHk,.5+.5*Math.sin(t*9));
+  // SPLIT entrance: top cream drops in, bottom rises
+  const s=eio(p(t,T_SPLIT,T_SPLIT+.6));
+  $('top').style.transform=`translateY(${-(1-s)*960}px)`;
+  $('bot').style.transform=`translateY(${(1-s)*960}px)`;
+  const ln=eo(p(t,T_SPLIT+.5,T_SPLIT+1.0));$('line').style.left=(540-540*ln)+'px';$('line').style.width=(1080*ln)+'px';
+  inn($('lab1'),t,T_SPLIT+.6,.4,20);inn($('lab2'),t,T_SPLIT+.6,.4,20);
+  actions.forEach((a,i)=>{const el=$('ac'+i);const t0=a[2],t1=i<2?actions[i+1][2]:99;
+    const kin=eo(p(t,t0,t0+.45)),kout=eio(p(t,t1-.1,t1+.25));
+    el.style.opacity=kin*(1-kout);el.style.transform=`translateX(${(1-kin)*260-kout*260}px)`;});
+  // list
+  let n=0;[...LI.children].forEach((el,i)=>{const k=back(p(t,times[i],times[i]+.3));el.style.opacity=p(t,times[i],times[i]+.15);el.style.transform=`translateX(${(1-k)*-120}px)`;if(t>=times[i])n++;});
+  const vis=6;let off=0;for(let i=vis;i<items.length;i++)off+=104*eo(p(t,times[i]-.05,times[i]+.3));
+  LI.style.transform=`translateY(${-off}px)`;
+  $('cnt').textContent=n?('pendências: '+n):'';
+  // panic shake in last beat
+  const sh=p(t,9.0,11.4)*10;$('bot').style.transform+=` translate(${Math.sin(t*61)*sh}px,${Math.cos(t*47)*sh*0.6}px)`;
+  // exit: split collapses into line
+  const ex=eio(p(t,T_M1-.1,T_M1+.5));
+  if(ex>0){$('m1').style.clipPath=`inset(${960*(1-ex)}px 0 ${960*(1-ex)}px 0)`}
+
+  // M1
+  inn($('m1a'),t,T_M1+.4,.5);
+  const kb=back(p(t,T_M1+1.1,T_M1+1.6));$('m1b').style.opacity=p(t,T_M1+1.1,T_M1+1.3);$('m1b').style.transform=`scale(${0.7+0.3*kb})`;
+  // M2 wipe from left
+  const w2=eio(p(t,T_M2-.1,T_M2+.5));$('m2').style.clipPath=`inset(0 ${1080*(1-w2)}px 0 0)`;
+  inn($('m2a'),t,T_M2+.4,.5);inn($('m2b'),t,T_M2+1.6,.6);
+  // BREATH: circle grows from center
+  const w3=eio(p(t,T_BR-.1,T_BR+.5));$('br').style.clipPath=`circle(${w3*1200}px at 540px 960px)`;
+  inn($('brt'),t,T_BR+.3,.5);
+  const b0=T_BR+1.0; // inspire 4s, segure 4s, solte 6s
+  let sc,word='',num='';
+  if(t<b0){sc=.45}
+  else if(t<b0+4){const x=(t-b0)/4;sc=.45+.55*Math.sin(x*Math.PI/2);word='inspire';num=Math.floor(t-b0)+1}
+  else if(t<b0+8){sc=1+0.015*Math.sin((t-b0)*6);word='segure';num=Math.floor(t-b0-4)+1}
+  else if(t<b0+14){const x=(t-b0-8)/6;sc=1-.55*(1-Math.cos(x*Math.PI))/2;word='solte';num=Math.floor(t-b0-8)+1}
+  else{sc=.45}
+  const circ=$('circ');circ.style.opacity=p(t,T_BR+.4,T_BR+.9);circ.style.transform=`scale(${0.7+0.3*(sc-.45)/.55})`;breathe(CB,(sc-.45)/.55);inn($('charB'),t,T_BR+.4,.6,80);
+  $('brw').textContent=word;$('brn').textContent=num;
+  const pf=(t-b0)%1;$('brn').style.opacity=word?Math.min(1,pf*6):0;$('brw').style.opacity=word?1:0;
+  inn($('brs'),t,T_BR+.8,.5,30);inn($('brr'),t,b0+13.2,.6,30);
+  // CTA
+  const w4=eio(p(t,T_CTA-.1,T_CTA+.5));$('cta').style.clipPath=`inset(${1920*(1-w4)}px 0 0 0)`;
+  inn($('c1'),t,T_CTA+.4,.4);
+  const kc=back(p(t,T_CTA+.8,T_CTA+1.3));$('c2').style.opacity=p(t,T_CTA+.8,T_CTA+1);$('c2').style.transform=`scale(${0.6+0.4*kc})`;
+  inn($('c3'),t,T_CTA+1.5,.5);inn($('logo'),t,T_CTA+2.1,.5,20);inn($('sig'),t,T_CTA+2.3,.5,20);
+}
+window.render=render;window.END=END;
+document.fonts.ready.then(()=>{window.ready=true});
+</script></body></html>

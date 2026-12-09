@@ -1,5 +1,19 @@
 # Reel 2 · Série CULPA · A culpa de descansar
-Rascunho para aprovação · 2026-12-09 · sem rosto, texto na tela
+Rascunho para aprovação · 2026-12-09 · sem rosto
+
+## Versão animada (atual) · reel2-culpa-de-descansar.mp4
+38 s, 1080x1920, sem áudio (colocar a música no próprio Instagram). Personagem ilustrada no traço da marca.
+
+| Tempo | Cena |
+|---|---|
+| 0 a 2,6 s | Fundo verde. "Você parou." e "A cabeça, não." Personagem agitada, com rabisco girando sobre a cabeça. |
+| 2,6 a 11,6 s | Tela dividida. Em cima, VOCÊ: "Deita no sofá.", "Abre a série.", "Fecha os olhos." Embaixo, SUA CABEÇA: lista de pendências que cresce cada vez mais rápido, com contador, e treme no fim. |
+| 11,6 a 15,2 s | "Descanso com culpa não descansa." |
+| 15,2 a 19 s | "Não é falta de disciplina. É um padrão aprendido: só pode parar quem já terminou tudo." |
+| 19 a 34,4 s | "Faça comigo, agora." Personagem respira em tempo real: inspire 4, segure 4, solte 6, com contagem na tela. Fecha com "Repita três vezes, antes de levantar." |
+| 34,4 a 38,5 s | "Comente DESCANSO e me conte qual tarefa grita mais alto quando você para." + assinatura |
+
+## Versão estática anterior (6 cenas)
 
 - Duração alvo: 20 s (6 cenas)
 - Visual: mesmo padrão do Reel 1 (creme e verde escuro alternados, serifa, destaque em dourado itálico, arcos nos cantos)
