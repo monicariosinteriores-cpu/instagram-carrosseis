@@ -80,6 +80,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--g)}
   <div id="sig" class="abs center b" style="top:1540px;font-size:40px;letter-spacing:6px;color:#D9D4C4">Mônica Rios · Método PRISMA®</div>
 </div>
 
+<svg id="wm" class="abs" style="left:465px;top:56px;width:150px;height:105px" viewBox="0 0 600 420">
+ <defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2C276"/><stop offset=".5" stop-color="#C79A3E"/><stop offset="1" stop-color="#E0BE6E"/></linearGradient></defs>
+ <g fill="none" stroke="url(#gd)" stroke-width="9" stroke-linejoin="miter" class="wml">
+  <path pathLength="1" d="M298 78 L130 355 L468 355 Z"/><path pathLength="1" d="M298 78 L298 355"/><path pathLength="1" d="M118 232 L485 232"/>
+  <path pathLength="1" d="M140 350 L298 250 L458 350"/></g>
+ <circle cx="298" cy="232" r="9" fill="#E2C276"/></svg>
 <!-- brand arcs on top -->
 <div class="arc" id="a1" style="right:-380px;top:-390px"></div>
 <div class="arc" id="a2" style="left:-390px;bottom:-390px"></div>
@@ -120,6 +126,9 @@ function render(t){
   $('a1').style.transform=`rotate(${t*3}deg) scale(${1+0.03*Math.sin(t)})`;
   $('a2').style.transform=`rotate(${-t*3}deg) scale(${1+0.03*Math.cos(t)})`;
 
+  // logo PRISMA: desenha no início, some no CTA (que já tem a logo grande)
+  const wd=eio(p(t,0.2,1.4));document.querySelectorAll('.wml path').forEach(pa=>{pa.style.strokeDasharray=1;pa.style.strokeDashoffset=1-wd});
+  $('wm').style.opacity=1-p(t,T_CTA,T_CTA+.4);
   inn($('hk1'),t,0.1,.5,80);
   const k2=back(p(t,1.0,1.5));$('hk2').style.opacity=p(t,1.0,1.2);$('hk2').style.transform=`scale(${0.6+0.4*k2})`;
 
