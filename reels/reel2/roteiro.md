@@ -46,3 +46,6 @@ Para hoje: antes de levantar do sofá, inspire em 4, segure em 4, solte em 6. Tr
 Comente DESCANSO e me conte qual tarefa grita mais alto quando você para.
 
 #culpa #descanso #saudeemocional #autoconhecimento #padroesemocionais #mulheres40mais #cansacomental #mudancanapratica #metodoprisma #monicarios
+
+## Versão animada B (só texto, sem personagem) · reel2b-culpa-de-descansar-texto.mp4
+25,5 s, mesmos textos da versão estática, com movimento: palavras entrando uma a uma, pendências subindo ao fundo na cena "Lista", transições em cortina e círculo pulsando na respiração.

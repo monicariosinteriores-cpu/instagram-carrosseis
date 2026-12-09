@@ -2,7 +2,7 @@ const {chromium}=require('playwright');const {spawn}=require('child_process');
 (async()=>{
  const mode=process.argv[2];const b=await chromium.launch();
  const pg=await b.newPage({viewport:{width:1080,height:1920}});
- await pg.goto('file://'+__dirname+'/index.html');await pg.waitForFunction('window.ready');
+ await pg.goto('file://'+__dirname+'/'+(process.env.DIR?'../'+process.env.DIR:'.')+'/index.html');await pg.waitForFunction('window.ready');
  if(mode==='stills'){const ts=process.argv.slice(3).map(Number);
    for(const t of ts){await pg.evaluate(t=>render(t),t);await pg.screenshot({path:`stills/t${t}.jpg`,type:'jpeg',quality:70});}
  } else {

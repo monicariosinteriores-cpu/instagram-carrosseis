@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:DMS;src:url(../fonte/fonts/fontsource-dm-serif-display-5.3.1/package/files/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:DMS;font-style:italic;src:url(../fonte/fonts/fontsource-dm-serif-display-5.3.1/package/files/dm-serif-display-latin-400-italic.woff2)}
+@font-face{font-family:GAR;src:url(../fonte/fonts/fontsource-eb-garamond-5.3.1/package/files/eb-garamond-latin-400-normal.woff2)}
+@font-face{font-family:GAR;font-style:italic;src:url(../fonte/fonts/fontsource-eb-garamond-5.3.1/package/files/eb-garamond-latin-400-italic.woff2)}
+:root{--g:#173325;--c:#FAF9F4;--ink:#16241F;--au:#B8892E;--au2:#D2AE5A}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--g)}
+.abs{position:absolute}.full{position:absolute;inset:0;overflow:hidden}
+.h{font-family:DMS;line-height:1.06;letter-spacing:-1px}
+.h i{font-style:italic}.au i{color:var(--au)}.au2 i{color:var(--au2)}
+.b{font-family:GAR}
+.center{left:0;right:0;text-align:center;padding:0 90px}
+.left{left:110px;right:110px}
+.w{display:inline-block;white-space:pre}
+.arc{position:absolute;border-radius:50%;border:3px solid var(--au2);width:760px;height:760px}
+.rule{height:4px;background:var(--au2);width:0}
+.ghost{position:absolute;font-family:GAR;font-size:46px;color:#D2AE5A;display:flex;gap:22px;align-items:center;white-space:nowrap}
+.ghost .box{width:36px;height:36px;border:3px solid #D2AE5A;border-radius:5px}
+</style></head><body>
+
+<div id="s1" class="full" style="background:var(--c)">
+  <div id="t1" class="abs center h au" style="top:620px;font-size:150px;color:var(--ink)"></div>
+</div>
+<div id="s2" class="full" style="background:var(--g)">
+  <div id="ghosts" class="full"></div>
+  <div id="l2a" class="abs left h au2" style="top:700px;font-size:240px;color:var(--c)"><i>Lista</i></div>
+  <div id="r2" class="abs rule" style="left:110px;top:990px"></div>
+  <div id="l2b" class="abs left b" style="top:1040px;font-size:72px;line-height:1.25;color:#EDE8DA">Deitou no sofá e começou a contar tudo o que ainda falta.</div>
+</div>
+<div id="s3" class="full" style="background:var(--c)">
+  <div id="l3a" class="abs center h" style="top:640px;font-size:140px;color:var(--ink)">Descanso com culpa</div>
+  <div id="l3b" class="abs center h au" style="top:1000px;font-size:160px;color:var(--ink)"><i>não descansa.</i></div>
+</div>
+<div id="s4" class="full" style="background:var(--g)">
+  <div id="l4a" class="abs center h" style="top:500px;font-size:112px;color:var(--c)">Não é falta de disciplina.</div>
+  <div id="r4" class="abs rule" style="left:440px;top:800px"></div>
+  <div id="l4b" class="abs center h au2" style="top:880px;font-size:112px;color:var(--c)">É um <i>padrão aprendido</i>: só pode parar quem já terminou tudo.</div>
+</div>
+<div id="s5" class="full" style="background:var(--c)">
+  <div id="ring" class="abs" style="left:190px;top:610px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,#F3EAD3 0%,#EBDAB2 70%,#DEC48A 100%);border:4px solid var(--au)"></div>
+  <div id="l5a" class="abs center h au" style="top:260px;font-size:104px;color:var(--ink)">Hoje, <i>antes de levantar</i>:</div>
+  <div id="b1" class="abs center h" style="top:740px;font-size:100px;color:var(--ink)">inspire em <i style="color:var(--au)">4</i></div>
+  <div id="b2" class="abs center h" style="top:900px;font-size:100px;color:var(--ink)">segure em <i style="color:var(--au)">4</i></div>
+  <div id="b3" class="abs center h" style="top:1060px;font-size:100px;color:var(--ink)">solte em <i style="color:var(--au)">6</i></div>
+  <div id="l5b" class="abs center h au" style="top:1460px;font-size:130px;color:var(--ink)"><i>Três vezes.</i></div>
+</div>
+<div id="s6" class="full" style="background:var(--g)">
+  <div id="c1" class="abs center h" style="top:560px;font-size:110px;color:var(--c)">Comente</div>
+  <div id="c2" class="abs center h au2" style="top:690px;font-size:190px;color:var(--c)"><i>DESCANSO</i></div>
+  <div id="c3" class="abs center b" style="top:960px;font-size:62px;line-height:1.3;color:#EDE8DA">e me conte qual tarefa grita mais alto quando você para.</div>
+  <img id="logo" src="../fonte/logo.png" class="abs" style="left:440px;top:1360px;width:200px">
+  <div id="sig" class="abs center b" style="top:1540px;font-size:40px;letter-spacing:6px;color:#D9D4C4">Mônica Rios · Método PRISMA®</div>
+</div>
+<div class="arc" id="a1" style="right:-380px;top:-390px"></div>
+<div class="arc" id="a2" style="left:-390px;bottom:-390px"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function inn(el,t,t0,d=.5,dy=60){const k=eo(p(t,t0,t0+d));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`;}
+function pop(el,t,t0,d=.5){const k=back(p(t,t0,t0+d));el.style.opacity=p(t,t0,t0+d*.4);el.style.transform=`scale(${.6+.4*k})`;}
+function show(el,on){el.style.display=on?'block':'none'}
+
+// scene 1: word by word
+const words=[["Você",0],[" parou.",0],["\nE a",1],[" cabeça",1],["\n<i>continuou</i>",1],["\n<i>trabalhando</i>.",1]];
+$('t1').innerHTML=words.map((w,i)=>w[0].startsWith('\n')?'<br><span class="w" id="w'+i+'">'+w[0].slice(1)+'</span>':'<span class="w" id="w'+i+'">'+w[0]+'</span>').join('');
+const wt=[0.15,0.45,1.1,1.35,1.7,2.0];
+// scene 2 ghosts: pendências subindo no fundo
+const gl=["responder aquele e-mail","a roupa na máquina","a mensagem sem resposta","o mercado de amanhã","a reunião de segunda","ligar para a mãe","o presente que falta","a planilha","a louça","as contas do mês","o prazo de sexta","a festa da escola","o relatório","a geladeira vazia"];
+const G=$('ghosts');gl.forEach((s,i)=>{const d=document.createElement('div');d.className='ghost';d.innerHTML='<div class="box"></div>'+s;d.id='g'+i;G.appendChild(d)});
+
+const T=[0,3.2,7.0,10.2,14.6,21.2],END=25.5;
+function render(t){
+  [1,2,3,4,5,6].forEach(i=>show($('s'+i),t>=T[i-1]&&(i==6||t<T[i]+.7)));
+  $('a1').style.transform=`rotate(${t*4}deg) scale(${1+0.04*Math.sin(t*1.3)})`;
+  $('a2').style.transform=`rotate(${-t*4}deg) scale(${1+0.04*Math.cos(t*1.3)})`;
+  // wipes
+  const wp=i=>eio(p(t,T[i]-.1,T[i]+.5));
+  $('s2').style.clipPath=`inset(0 0 0 ${1080*(1-wp(1))}px)`;
+  $('s3').style.clipPath=`inset(${960*(1-wp(2))}px 0 ${960*(1-wp(2))}px 0)`;
+  $('s4').style.clipPath=`inset(0 ${1080*(1-wp(3))}px 0 0)`;
+  $('s5').style.clipPath=`circle(${wp(4)*1200}px at 540px 960px)`;
+  $('s6').style.clipPath=`inset(${1920*(1-wp(5))}px 0 0 0)`;
+  // S1
+  wt.forEach((w,i)=>{const el=$('w'+i);const k=eo(p(t,w,w+.35));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*50}px)`;});
+  // S2
+  const t2=T[1];
+  gl.forEach((s,i)=>{const el=$('g'+i);const st=t2+.2+i*.22;const life=p(t,st,st+3.2);
+    const x=(i*397)%620+30, y=1900-life*2100;el.style.left=x+'px';el.style.top=y+'px';
+    el.style.opacity=(life>0&&life<1)?0.22*Math.sin(life*Math.PI):0;});
+  pop($('l2a'),t,t2+.4,.55);$('r2').style.width=(300*eo(p(t,t2+.8,t2+1.3)))+'px';inn($('l2b'),t,t2+1.0,.5);
+  // S3
+  const t3=T[2];inn($('l3a'),t,t3+.4,.5);pop($('l3b'),t,t3+1.1,.5);
+  // S4
+  const t4=T[3];inn($('l4a'),t,t4+.4,.5);$('r4').style.width=(200*eo(p(t,t4+1.2,t4+1.6)))+'px';inn($('l4b'),t,t4+1.6,.6);
+  // S5
+  const t5=T[4];inn($('l5a'),t,t5+.3,.5);
+  const r=$('ring');r.style.opacity=p(t,t5+.4,t5+.9)*.9;
+  r.style.transform=`scale(${.9+.18*Math.sin((t-t5)*Math.PI/2.2)**2})`;
+  inn($('b1'),t,t5+1.0,.4,40);inn($('b2'),t,t5+2.1,.4,40);inn($('b3'),t,t5+3.2,.4,40);pop($('l5b'),t,t5+4.4,.5);
+  // S6
+  const t6=T[5];inn($('c1'),t,t6+.4,.4);pop($('c2'),t,t6+.8,.5);inn($('c3'),t,t6+1.5,.5);inn($('logo'),t,t6+2.1,.5,20);inn($('sig'),t,t6+2.3,.5,20);
+}
+window.render=render;window.END=END;document.fonts.ready.then(()=>{window.ready=true});
+</script></body></html>
