@@ -26,19 +26,19 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--g)}
 <div id="hook" class="full" style="background:var(--g)">
   <div id="charH" class="abs" style="left:240px;top:1180px;width:600px;height:760px"></div>
   <div id="hk1" class="abs center h" style="top:330px;font-size:150px;color:var(--c)">Você parou.</div>
-  <div id="hk2" class="abs center h au2" style="top:520px;font-size:150px;color:var(--c)"><i>A cabeça,</i><br><i>não.</i></div>
+  <div id="hk2" class="abs center h au2" style="top:530px;font-size:124px;color:var(--c)">E a cabeça <i>continuou trabalhando</i>.</div>
 </div>
 
 <!-- SPLIT -->
 <div id="split" class="full">
   <div id="bot" class="abs" style="left:0;right:0;top:960px;height:960px;background:var(--g);overflow:hidden">
-    <div id="lab2" class="abs cap" style="left:110px;top:70px;color:var(--au2)">Sua cabeça</div>
+    <div id="lab2" class="abs cap" style="left:110px;top:70px;color:var(--au2)"></div>
     <div id="cnt" class="abs b" style="right:90px;top:58px;font-size:46px;color:var(--au2);font-style:italic"></div>
     <div id="list" class="abs" style="left:0;right:0;top:170px;bottom:40px;overflow:hidden"><div id="listin" class="abs" style="left:0;right:0;top:0"></div></div>
   </div>
   <div id="top" class="abs" style="left:0;right:0;top:0;height:960px;background:var(--c);overflow:hidden">
-    <div id="lab1" class="abs cap" style="left:110px;top:120px;color:var(--au)">Você</div>
-    <div id="act" class="abs" style="left:0;right:0;top:330px;height:420px"></div>
+    <div id="lab1" class="abs cap" style="left:110px;top:120px;color:var(--au)"></div>
+    <div id="act" class="abs" style="left:0;right:0;top:200px;height:700px"></div>
   </div>
   <div id="line" class="abs" style="top:958px;height:4px;background:var(--au2);left:540px;width:0"></div>
 </div>
@@ -57,13 +57,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--g)}
 
 <!-- BREATH (cream) -->
 <div id="br" class="full" style="background:var(--c)">
-  <div id="brt" class="abs center h au" style="top:200px;font-size:104px;color:var(--ink)">Faça <i>comigo</i>, agora.</div>
+  <div id="brt" class="abs center h au" style="top:170px;font-size:92px;color:var(--ink)">Hoje, <i>antes de levantar</i>:</div>
   <div id="circ" class="abs" style="left:190px;top:420px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,#F3EAD3 0%,#EBDAB2 70%,#DEC48A 100%);border:4px solid var(--au)"></div>
   <div id="charB" class="abs" style="left:190px;top:440px;width:700px;height:880px"></div>
   <div id="brw" class="abs center h" style="top:1395px;font-size:100px;color:var(--ink)"></div>
   <div id="brn" class="abs center h" style="top:1490px;font-size:150px;color:var(--au);font-style:italic"></div>
   <div id="brs" class="abs center b" style="top:1700px;font-size:50px;color:var(--ink)">inspire em 4 · segure em 4 · solte em 6</div>
-  <div id="brr" class="abs center h au" style="top:1680px;font-size:72px;color:var(--ink);background:var(--c);padding-top:10px">Repita <i>três vezes</i>, antes de levantar.</div>
+  <div id="brr" class="abs center h au" style="top:1680px;font-size:110px;color:var(--ink);background:var(--c);padding-top:0">Três <i>vezes</i>.</div>
 </div>
 
 <!-- CTA (green) -->
@@ -89,9 +89,9 @@ const back=x=>{const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,
 function inn(el,t,t0,d=.5,dy=60){const k=eo(p(t,t0,t0+d));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`;}
 function show(el,on){el.style.display=on?'block':'none'}
 
-const actions=[["Deita no","<i>sofá.</i>",3.2],["Abre a","<i>série.</i>",6.0],["Fecha os","<i>olhos.</i>",8.6]];
+const actions=[["<i>Lista</i>","Deitou no sofá e começou a contar tudo o que ainda falta.",3.2]];
 const act=$('act');
-actions.forEach((a,i)=>{const d=document.createElement('div');d.className='abs center h au';d.style.cssText='top:0;font-size:150px;color:var(--ink)';d.innerHTML=a[0]+'<br>'+a[1];d.id='ac'+i;act.appendChild(d)});
+actions.forEach((a,i)=>{const d=document.createElement('div');d.className='abs center h au';d.style.cssText='top:0;font-size:190px;color:var(--ink)';d.innerHTML=a[0]+'<div class="b" style="font-size:66px;line-height:1.25;margin-top:50px;letter-spacing:0;padding:0 30px">'+a[1]+'</div>';d.id='ac'+i;act.appendChild(d)});
 const items=["responder aquele e-mail","a roupa na máquina","a mensagem sem resposta","o mercado de amanhã","a reunião de segunda","ligar para a mãe","o presente que falta","a planilha","a consulta remarcada","o que ela quis dizer","a louça","o relatório","as contas do mês","a festa da escola","o prazo de sexta","a academia","o grupo da família","a geladeira vazia"];
 // accelerating appearance times
 const times=[];let tt=3.6,gap=.75;for(let i=0;i<items.length;i++){times.push(tt);tt+=gap;gap=Math.max(.16,gap*.86)}
@@ -153,7 +153,7 @@ function render(t){
   $('bot').style.transform=`translateY(${(1-s)*960}px)`;
   const ln=eo(p(t,T_SPLIT+.5,T_SPLIT+1.0));$('line').style.left=(540-540*ln)+'px';$('line').style.width=(1080*ln)+'px';
   inn($('lab1'),t,T_SPLIT+.6,.4,20);inn($('lab2'),t,T_SPLIT+.6,.4,20);
-  actions.forEach((a,i)=>{const el=$('ac'+i);const t0=a[2],t1=i<2?actions[i+1][2]:99;
+  actions.forEach((a,i)=>{const el=$('ac'+i);const t0=a[2],t1=i<actions.length-1?actions[i+1][2]:99;
     const kin=eo(p(t,t0,t0+.45)),kout=eio(p(t,t1-.1,t1+.25));
     el.style.opacity=kin*(1-kout);el.style.transform=`translateX(${(1-kin)*260-kout*260}px)`;});
   // list
@@ -186,7 +186,7 @@ function render(t){
   const circ=$('circ');circ.style.opacity=p(t,T_BR+.4,T_BR+.9);circ.style.transform=`scale(${0.7+0.3*(sc-.45)/.55})`;breathe(CB,(sc-.45)/.55);inn($('charB'),t,T_BR+.4,.6,80);
   $('brw').textContent=word;$('brn').textContent=num;
   const pf=(t-b0)%1;$('brn').style.opacity=word?Math.min(1,pf*6):0;$('brw').style.opacity=word?1:0;
-  inn($('brs'),t,T_BR+.8,.5,30);inn($('brr'),t,b0+13.2,.6,30);
+  inn($('brs'),t,T_BR+.8,.5,30);inn($('brr'),t,b0+13.2,.6,30);$('brs').style.opacity*=1-p(t,b0+13.0,b0+13.3);
   // CTA
   const w4=eio(p(t,T_CTA-.1,T_CTA+.5));$('cta').style.clipPath=`inset(${1920*(1-w4)}px 0 0 0)`;
   inn($('c1'),t,T_CTA+.4,.4);

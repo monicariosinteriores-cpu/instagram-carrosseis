@@ -6,11 +6,11 @@ Rascunho para aprovação · 2026-12-09 · sem rosto
 
 | Tempo | Cena |
 |---|---|
-| 0 a 2,6 s | Fundo verde. "Você parou." e "A cabeça, não." Personagem agitada, com rabisco girando sobre a cabeça. |
-| 2,6 a 11,6 s | Tela dividida. Em cima, VOCÊ: "Deita no sofá.", "Abre a série.", "Fecha os olhos." Embaixo, SUA CABEÇA: lista de pendências que cresce cada vez mais rápido, com contador, e treme no fim. |
+| 0 a 2,6 s | Fundo verde. "Você parou. E a cabeça continuou trabalhando." Personagem agitada, com rabisco girando sobre a cabeça. |
+| 2,6 a 11,6 s | Tela dividida. Em cima: "Lista. Deitou no sofá e começou a contar tudo o que ainda falta." Embaixo: lista de pendências que cresce cada vez mais rápido, com contador, e treme no fim. |
 | 11,6 a 15,2 s | "Descanso com culpa não descansa." |
 | 15,2 a 19 s | "Não é falta de disciplina. É um padrão aprendido: só pode parar quem já terminou tudo." |
-| 19 a 34,4 s | "Faça comigo, agora." Personagem respira em tempo real: inspire 4, segure 4, solte 6, com contagem na tela. Fecha com "Repita três vezes, antes de levantar." |
+| 19 a 34,4 s | "Hoje, antes de levantar:" Personagem respira em tempo real: inspire 4, segure 4, solte 6, com contagem na tela. Fecha com "Três vezes." |
 | 34,4 a 38,5 s | "Comente DESCANSO e me conte qual tarefa grita mais alto quando você para." + assinatura |
 
 ## Versão estática anterior (6 cenas)
