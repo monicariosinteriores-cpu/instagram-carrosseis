@@ -49,3 +49,6 @@ Comente DESCANSO e me conte qual tarefa grita mais alto quando você para.
 
 ## Versão animada B (só texto, sem personagem) · reel2b-culpa-de-descansar-texto.mp4
 25,5 s, mesmos textos da versão estática, com movimento: palavras entrando uma a uma, pendências subindo ao fundo na cena "Lista", transições em cortina e círculo pulsando na respiração.
+
+## Versão animada C (tela dividida original, inspire com tempo marcado) · reel2c-tela-dividida.mp4
+38,5 s. Textos da primeira animação em tela dividida ("Você parou. A cabeça, não.", VOCÊ / SUA CABEÇA, "Faça comigo, agora."). Na fase inspire: anel dourado que enche em 4 s, 4 marcas que acendem a cada segundo, número que salta e ondas de ar entrando. Segure e solte sem alteração.

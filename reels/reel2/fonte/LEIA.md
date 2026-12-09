@@ -4,3 +4,4 @@ Fonte do vídeo animado do Reel 2. Para gerar de novo:
    node render.js stills 2 10 22   gera quadros soltos em stills/
 
 Versão B (só texto): DIR=fonte-b node render.js video ../reel2b-culpa-de-descansar-texto.mp4
+Versão C (tela dividida, inspire marcado): DIR=fonte-c node render.js video ../reel2c-tela-dividida.mp4
