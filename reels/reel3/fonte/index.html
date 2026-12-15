@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;font-weight:300 700;src:url(../../../fonts/gf/CG.ttf)}
+@font-face{font-family:CG;font-weight:300 700;font-style:italic;src:url(../../../fonts/gf/CGi.ttf)}
+@font-face{font-family:JO;font-weight:400;src:url(../../../fonts/fontsource-jost-5.3.1/package/files/jost-latin-400-normal.woff2)}
+@font-face{font-family:JO;font-weight:500;src:url(../../../fonts/fontsource-jost-5.3.1/package/files/jost-latin-500-normal.woff2)}
+:root{--g:#3D4F46;--gd:#2C3A33;--be:#F3F0E7;--au:#CBA135;--au2:#B08A2E}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--be);-webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+.txt{position:absolute;left:90px;right:90px;top:210px;text-align:center;font-family:CG;font-weight:600;font-size:96px;line-height:1.05;color:var(--gd)}
+.txt i{font-style:italic;color:var(--au2)}
+.sub{font-family:JO;font-weight:400;font-size:46px;line-height:1.4;color:var(--g);margin-top:34px}
+.arc{position:absolute;border-radius:50%;border:3px solid var(--au);width:760px;height:760px}
+.bub{position:absolute;left:470px;top:770px;background:#fff;border:3px solid var(--g);border-radius:40px;padding:26px 34px;font-family:JO;font-size:40px;color:var(--gd);white-space:nowrap}
+.bub:after{content:'';position:absolute;left:40px;bottom:-26px;border:14px solid transparent;border-top:16px solid var(--g)}
+</style></head><body>
+<div id="bg" class="abs" style="inset:0;background:var(--g);opacity:0"></div>
+<div class="arc" id="a1" style="right:-450px;top:-500px"></div>
+<div class="arc" id="a2" style="left:-390px;bottom:-390px"></div>
+<div id="char" class="abs" style="left:190px;top:860px;width:700px;height:930px"></div>
+<div id="bub" class="bub">Pode me ajudar no sábado?</div>
+<div id="cnt" class="abs" style="left:0;right:0;top:740px;text-align:center;font-family:JO;font-weight:500;font-size:44px;letter-spacing:6px;color:var(--au2)"></div>
+<div id="texts"></div>
+<svg id="save" class="abs" style="left:465px;top:1010px;width:150px;height:190px" viewBox="0 0 150 190"><path id="savep" pathLength="1" d="M20 10 H130 V178 L75 132 L20 178 Z" fill="none" stroke="#CBA135" stroke-width="10" stroke-linejoin="round"/></svg>
+<div id="sig" class="abs" style="left:0;right:0;top:1290px;text-align:center;font-family:JO;font-weight:500;font-size:36px;letter-spacing:6px;color:var(--au)">MÔNICA RIOS · MÉTODO PRISMA®</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+
+// personagem
+$('char').innerHTML=`<svg viewBox="0 0 600 800" width="100%" height="100%" style="overflow:visible">
+ <g id="torso"><path d="M262 440 C190 450 110 480 85 580 L60 820 L540 820 L515 580 C490 480 410 450 338 440 Z" fill="#3D4F46" stroke="#2C3A33" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M250 448 Q300 520 350 448" fill="none" stroke="#F3F0E7" stroke-width="6" stroke-linecap="round"/></g>
+ <g id="head">
+  <path d="M268 360 L262 445 M332 360 L338 445" stroke="#2C3A33" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="300" cy="110" r="52" fill="#3D4F46" stroke="#2C3A33" stroke-width="6"/>
+  <ellipse cx="300" cy="250" rx="108" ry="132" fill="#FBF9F3" stroke="#2C3A33" stroke-width="6"/>
+  <path d="M192 250 C180 140 240 118 300 120 C370 118 425 150 408 250 C395 200 350 170 300 175 C250 172 205 195 192 250 Z" fill="#3D4F46" stroke="#2C3A33" stroke-width="6" stroke-linejoin="round"/>
+  <g id="eyesO" fill="#2C3A33"><circle id="e1" cx="262" cy="262" r="9"/><circle id="e2" cx="338" cy="262" r="9"/></g>
+  <g id="eyesC" fill="none" stroke="#2C3A33" stroke-width="6" stroke-linecap="round" opacity="0"><path d="M240 262 q22 16 44 0"/><path d="M316 262 q22 16 44 0"/></g>
+  <path id="brow" d="M238 226 q24 -10 48 2 M314 228 q24 -12 48 -2" fill="none" stroke="#2C3A33" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 272 q-10 32 6 40" fill="none" stroke="#2C3A33" stroke-width="5" stroke-linecap="round"/>
+  <path id="mouth" d="M280 340 q20 6 40 0" fill="none" stroke="#2C3A33" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <g id="rings" fill="none" stroke="#CBA135" stroke-width="4"><circle id="r0" cx="300" cy="405" r="0"/><circle id="r1" cx="300" cy="405" r="0"/><circle id="r2" cx="300" cy="405" r="0"/></g>
+ <path id="knot" pathLength="1" d="M262 405 C272 372 322 368 316 400 C310 432 268 428 280 398 C292 368 338 380 330 410 C322 440 282 432 292 404 C300 382 326 392 338 405" fill="none" stroke="#CBA135" stroke-width="8" stroke-linecap="round"/>
+</svg>`;
+
+// textos por cena [inicio, fim, html]
+const S=[
+ [0.2,4.2,`Aquele <i>nó na garganta</i> antes de dizer “não” não é frescura.`],
+ [4.2,8.4,`É o corpo lembrando de quando dizer não <i>tinha um preço</i>.`],
+ [8.4,12.8,`Talvez você tenha aprendido cedo que <i>agradar era mais seguro</i>.`],
+ [12.8,18.0,`Hoje o nó aparece antes da palavra.<div class="sub">Ele não é o problema. Ele é o <b style="color:#B08A2E;font-weight:500">aviso</b>.</div>`],
+ [18.0,36.2,`Da próxima vez, antes de responder: <i>três respirações longas</i>.<div class="sub">Só perceba o nó. Não precisa decidir nada ainda.</div>`],
+ [36.2,99,`<i>Salva</i> para lembrar na hora certa.`]];
+S.forEach((s,i)=>{const d=document.createElement('div');d.className='txt';d.id='t'+i;d.innerHTML=s[2];$('texts').appendChild(d)});
+
+const B0=20.6, BD=5, END=40.5; // 3 respirações de 5 s (2,5 entra, 2,5 sai)
+function render(t){
+  $('a1').style.transform=`rotate(${t*3}deg)`;$('a2').style.transform=`rotate(${-t*3}deg)`;
+  S.forEach((s,i)=>{const el=$('t'+i);const kin=eo(p(t,s[0],s[0]+.5)),kout=eio(p(t,s[1]-.35,s[1]));
+    el.style.opacity=kin*(1-kout);el.style.transform=`translateY(${(1-kin)*50-kout*30}px)`;});
+  // personagem entra
+  const ce=eo(p(t,0,.7));$('char').style.transform=`translateY(${(1-ce)*300}px)`;
+  // cena 1: pedido chega, nó aparece
+  const bk=back(p(t,.8,1.2));$('bub').style.opacity=p(t,.8,1)*(1-p(t,3.9,4.2));$('bub').style.transform=`scale(${.5+.5*bk})`;$('bub').style.transformOrigin='40px 100%';
+  let knotDraw=eo(p(t,1.6,3.0)), knotScale=1, knotOp=1;
+  // aperto: pulsa mais rápido nas cenas 2 e 3
+  const tight=p(t,4.2,5)*(1-p(t,17.5,18.5));
+  knotScale=1+(0.05+0.07*tight)*Math.sin(t*(4+6*tight));
+  // olhar baixo e sorriso forçado
+  const down=p(t,4.4,5)*(1-p(t,12.6,13.2));
+  $('e1').setAttribute('cy',262+8*down);$('e2').setAttribute('cy',262+8*down);
+  const smile=p(t,8.6,9.2)*(1-p(t,12.6,13.2));
+  $('mouth').setAttribute('d',smile>0?`M272 336 q28 ${4+12*smile} 56 0`:'M280 340 q20 6 40 0');
+  $('brow').setAttribute('d',`M238 ${226-6*smile} q24 ${-10-4*smile} 48 ${2+6*down} M314 ${228+6*down} q24 ${-12-4*smile} 48 -2`);
+  // cena 4: aviso (ondas)
+  for(let i=0;i<3;i++){const ph=((t-12.8)*0.7+i/3)%1;const on=t>13.2&&t<18.0;
+    $('r'+i).setAttribute('r',40+ph*260);$('r'+i).setAttribute('opacity',on?0.8*(1-ph):0);}
+  // cena 5: respirar e soltar o nó
+  let breath=0,cyc=0;
+  if(t>=B0&&t<B0+3*BD){const x=(t-B0)%BD;cyc=Math.floor((t-B0)/BD)+1;breath=x<2.5?Math.sin(x/2.5*Math.PI/2):Math.cos((x-2.5)/2.5*Math.PI/2);}
+  $('torso').style.transformOrigin='300px 820px';$('torso').style.transform=`scale(${1+.035*breath},${1+.06*breath})`;
+  $('head').style.transform=`translateY(${-24*breath}px)`;
+  const closed=p(t,19.0,19.4)*(1-p(t,36.0,36.4));$('eyesC').setAttribute('opacity',closed);$('eyesO').setAttribute('opacity',1-closed);
+  const loosen=p(t,B0,B0+3*BD);
+  knotOp=1-0.75*loosen;knotScale*=1-0.35*loosen;
+  const kn=$('knot');kn.style.strokeDasharray=1;kn.style.strokeDashoffset=1-knotDraw*(1-0.6*loosen);
+  kn.setAttribute('opacity',knotOp);kn.style.transformOrigin='300px 405px';kn.style.transform=`translateY(${-24*breath}px) scale(${knotScale})`;
+  $('rings').style.transform=`translateY(${-24*breath}px)`;
+  $('cnt').textContent=cyc?(['','INSPIRE','SOLTE'][((t-B0)%BD)<2.5?1:2]+'  ·  '+cyc+' DE 3'):'';
+  $('cnt').style.opacity=cyc?1:0;
+  // cena 6: fundo verde, personagem sai, ícone salvar
+  const f=eio(p(t,36.2,36.9));$('bg').style.opacity=f;
+  $('char').style.opacity=1-f;
+  document.querySelectorAll('.txt').forEach(el=>{el.style.color=f>.5?'#F3F0E7':''});
+  const sv=eo(p(t,37.0,38.0));$('savep').style.strokeDasharray=1;$('savep').style.strokeDashoffset=1-sv;$('save').style.opacity=f;
+  $('savep').setAttribute('fill',t>38.1?`rgba(203,161,53,${p(t,38.1,38.5)})`:'none');
+  $('sig').style.opacity=p(t,38.3,38.8);
+}
+window.render=render;window.END=END;
+document.fonts.ready.then(()=>{window.ready=true});
+</script></body></html>
