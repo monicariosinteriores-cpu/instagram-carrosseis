@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;font-weight:300 700;src:url(../fonts/gf/CG.ttf)}
+@font-face{font-family:CG;font-weight:300 700;font-style:italic;src:url(../fonts/gf/CGi.ttf)}
+@font-face{font-family:JO;font-weight:400;src:url(../fonts/fontsource-jost-5.3.1/package/files/jost-latin-400-normal.woff2)}
+@font-face{font-family:JO;font-weight:500;src:url(../fonts/fontsource-jost-5.3.1/package/files/jost-latin-500-normal.woff2)}
+:root{--g:#3D4F46;--gd:#2C3A33;--be:#F3F0E7;--au:#CBA135;--au2:#B08A2E}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--be);-webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+.txt{position:absolute;left:90px;right:90px;top:200px;text-align:center;font-family:CG;font-weight:600;font-size:92px;line-height:1.05;color:var(--gd)}
+.txt i{font-style:italic;color:var(--au2)}
+.sub{font-family:JO;font-weight:400;font-size:46px;line-height:1.35;color:var(--g);margin-top:30px}
+.sg{display:flex;gap:26px;align-items:flex-start;text-align:left;font-family:JO;font-size:48px;line-height:1.3;color:var(--gd);margin-top:40px}
+.sg b{flex:none;width:70px;height:70px;border-radius:50%;background:var(--au);color:#fff;font-weight:500;display:flex;align-items:center;justify-content:center;font-size:40px}
+.arc{position:absolute;border-radius:50%;border:3px solid var(--au);width:760px;height:760px}
+.chip{position:absolute;padding:18px 30px;border-radius:40px;background:#fff;border:3px solid var(--au);font-family:JO;font-weight:500;font-size:40px;color:var(--gd)}
+</style></head><body>
+<div id="bg" class="abs" style="inset:0;background:var(--g);opacity:0"></div>
+<div class="arc" id="a1" style="right:-450px;top:-500px"></div>
+<div class="arc" id="a2" style="left:-390px;bottom:-390px"></div>
+
+<!-- menina -->
+<div id="girl" class="abs" style="left:300px;top:1080px;width:480px;height:840px">
+<svg viewBox="0 0 400 700" width="100%" height="100%" style="overflow:visible">
+ <path d="M150 380 C100 395 70 430 60 500 L40 700 L360 700 L340 500 C330 430 300 395 250 380 Z" fill="#CBA135" stroke="#2C3A33" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M165 330 L160 385 M235 330 L240 385" stroke="#2C3A33" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="80" cy="190" r="42" fill="#3D4F46" stroke="#2C3A33" stroke-width="6"/>
+ <circle cx="320" cy="190" r="42" fill="#3D4F46" stroke="#2C3A33" stroke-width="6"/>
+ <ellipse cx="200" cy="215" rx="122" ry="130" fill="#FBF9F3" stroke="#2C3A33" stroke-width="6"/>
+ <path d="M80 210 C70 110 140 82 200 84 C270 82 335 115 320 210 C300 150 255 128 200 130 C150 128 100 150 80 210 Z" fill="#3D4F46" stroke="#2C3A33" stroke-width="6" stroke-linejoin="round"/>
+ <g fill="#2C3A33"><circle id="ge1" cx="160" cy="230" r="10"/><circle id="ge2" cx="240" cy="230" r="10"/></g>
+ <path id="gm" d="M178 290 q22 14 44 0" fill="none" stroke="#2C3A33" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="135" cy="268" r="14" fill="#E8B9A0" opacity=".6"/><circle cx="265" cy="268" r="14" fill="#E8B9A0" opacity=".6"/>
+</svg></div>
+
+<!-- nuvem / humor da casa -->
+<svg id="cloud" class="abs" style="left:600px;top:840px;width:360px;height:228px" viewBox="0 0 300 190">
+ <path d="M70 160 C20 160 15 95 65 90 C70 40 140 30 160 70 C185 30 260 45 250 100 C295 105 290 160 245 160 Z" fill="#fff" stroke="#3D4F46" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M110 185 l-12 18 M150 185 l-12 18 M190 185 l-12 18" stroke="#3D4F46" stroke-width="5" stroke-linecap="round"/>
+</svg>
+<div id="ch0" class="chip">arrumava</div><div id="ch1" class="chip">ajudava</div><div id="ch2" class="chip">resolvia</div>
+
+<!-- adulta -->
+<div id="adult" class="abs" style="left:190px;top:900px;width:700px;height:930px">
+<svg viewBox="0 0 600 800" width="100%" height="100%" style="overflow:visible">
+ <g id="sofa" opacity="0"><rect x="-40" y="560" width="680" height="200" rx="60" fill="#E4DCC8" stroke="#2C3A33" stroke-width="6"/><rect x="-80" y="600" width="90" height="200" rx="40" fill="#E4DCC8" stroke="#2C3A33" stroke-width="6"/><rect x="590" y="600" width="90" height="200" rx="40" fill="#E4DCC8" stroke="#2C3A33" stroke-width="6"/></g>
+ <g id="atorso"><path d="M262 440 C190 450 110 480 85 580 L60 820 L540 820 L515 580 C490 480 410 450 338 440 Z" fill="#3D4F46" stroke="#2C3A33" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M250 448 Q300 520 350 448" fill="none" stroke="#F3F0E7" stroke-width="6" stroke-linecap="round"/></g>
+ <g id="ahead">
+  <path d="M268 360 L262 445 M332 360 L338 445" stroke="#2C3A33" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="300" cy="110" r="52" fill="#3D4F46" stroke="#2C3A33" stroke-width="6"/>
+  <ellipse cx="300" cy="250" rx="108" ry="132" fill="#FBF9F3" stroke="#2C3A33" stroke-width="6"/>
+  <path d="M192 250 C180 140 240 118 300 120 C370 118 425 150 408 250 C395 200 350 170 300 175 C250 172 205 195 192 250 Z" fill="#3D4F46" stroke="#2C3A33" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#2C3A33"><circle id="ae1" cx="262" cy="262" r="9"/><circle id="ae2" cx="338" cy="262" r="9"/></g>
+  <path d="M238 228 q24 -10 48 2 M314 230 q24 -12 48 -2" fill="none" stroke="#2C3A33" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 272 q-10 32 6 40" fill="none" stroke="#2C3A33" stroke-width="5" stroke-linecap="round"/>
+  <path d="M282 342 q18 -6 36 0" fill="none" stroke="#2C3A33" stroke-width="6" stroke-linecap="round"/>
+ </g></svg></div>
+<div id="todo" class="abs" style="left:640px;top:900px;font-family:JO;font-size:38px;color:var(--gd)"></div>
+
+<!-- linha do tempo menina > adulta (gancho) -->
+<svg id="tl" class="abs" style="left:0;top:0;width:1080px;height:1920px;pointer-events:none" viewBox="0 0 1080 1920">
+ <path id="tlp" pathLength="1" d="M300 1300 C460 1150 640 1150 800 1300" fill="none" stroke="#CBA135" stroke-width="6" stroke-dasharray="0.02 0.02" stroke-linecap="round"/>
+</svg>
+
+<div id="texts"></div>
+<div id="eu" class="abs" style="left:0;right:0;top:880px;text-align:center"><span style="display:inline-block;background:#F3F0E7;border-radius:60px;padding:30px 90px;font-family:CG;font-style:italic;font-weight:600;font-size:170px;color:#B08A2E">eu</span></div>
+<div id="sig" class="abs" style="left:0;right:0;top:1300px;text-align:center;font-family:JO;font-weight:500;font-size:36px;letter-spacing:6px;color:var(--au)">MÔNICA RIOS · MÉTODO PRISMA®</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const S=[
+ [0.2,4.8,`A criança que aprendeu a se adiantar pra agradar virou a adulta que <i>não descansa sem culpa</i>.`],
+ [4.8,8.8,`Ela percebia <i>o humor da casa</i> antes de todo mundo.`],
+ [8.8,13.2,`Arrumava, ajudava, resolvia. <i>Assim ninguém se chateava.</i>`],
+ [13.2,18.4,`Hoje ela é a adulta que só senta quando tudo está pronto.<div class="sub" id="nunca">E <b style="color:#B08A2E;font-weight:500">nunca está</b>.</div>`],
+ [18.4,28.4,`<i>Três sinais</i><div class="sg" id="s0"><b>1</b><span>Você se sente culpada quando descansa.</span></div><div class="sg" id="s1"><b>2</b><span>Você resolve antes de alguém pedir.</span></div><div class="sg" id="s2"><b>3</b><span>Você se sente útil, mas raramente vista.</span></div>`],
+ [28.4,99,`Se você se reconheceu, escreve <i>“eu”</i> nos comentários.`]];
+S.forEach((s,i)=>{const d=document.createElement('div');d.className='txt';d.id='t'+i;d.innerHTML=s[2];$('texts').appendChild(d)});
+const todos=["a louça","o almoço de domingo","o presente da tia","a roupa","o grupo da escola","a conta de luz"];
+$('todo').innerHTML=todos.map((s,i)=>`<div id="td${i}" style="margin-bottom:18px;display:flex;gap:16px;align-items:center"><span style="width:34px;height:34px;border:3px solid #CBA135;border-radius:6px;display:inline-block"></span>${s}</div>`).join('');
+const END=32.5;
+function show(el,o,tx=0,ty=0,s=1){el.style.opacity=o;el.style.transform=`translate(${tx}px,${ty}px) scale(${s})`}
+function render(t){
+  $('a1').style.transform=`rotate(${t*3}deg)`;$('a2').style.transform=`rotate(${-t*3}deg)`;
+  S.forEach((s,i)=>{const el=$('t'+i);const kin=eo(p(t,s[0],s[0]+.5)),kout=eio(p(t,s[1]-.35,s[1]));
+    el.style.opacity=kin*(1-kout);el.style.transform=`translateY(${(1-kin)*50-kout*30}px)`;});
+  // GANCHO: menina à esquerda, adulta à direita, linha do tempo
+  const g1=eo(p(t,0.3,1.0)), a1=eo(p(t,1.6,2.3));
+  // posições: gancho lado a lado; cenas 2-3 menina no centro; 4+ adulta no centro
+  const toC=eio(p(t,4.6,5.4)), gout=eio(p(t,13.0,13.6));
+  const gx=-230*(1-toC), gs=0.75+0.25*toC;
+  show($('girl'),g1*(1-gout),gx-60*gout,(1-g1)*200+40*(1-toC),gs);
+  $('girl').style.transformOrigin='50% 100%';
+  const ain=eio(p(t,13.2,14.0)), aout=eio(p(t,28.2,28.8));
+  let ax,aop,asc,ay;
+  if(t<5.4){ax=230+40*(1-a1);aop=a1*(1-p(t,4.6,5.0));asc=.72;ay=60}
+  else{ax=0;aop=ain*(1-aout);asc=1;ay=(1-ain)*200}
+  show($('adult'),aop,ax,ay,asc);$('adult').style.transformOrigin='50% 100%';
+  const tl=eo(p(t,2.2,3.2));$('tl').style.opacity=tl*(1-p(t,4.4,4.8));
+  $('tlp').style.strokeDashoffset=-t*.15;
+  // CENA 2: olhar de lado + nuvem
+  const look=p(t,5.2,5.6)*(1-p(t,8.6,9));
+  $('ge1').setAttribute('cx',160+14*look);$('ge2').setAttribute('cx',240+14*look);
+  const cb=back(p(t,5.6,6.1));$('cloud').style.opacity=p(t,5.6,5.8)*(1-p(t,8.5,8.9));
+  $('cloud').style.transform=`translateY(${Math.sin(t*2)*8}px) scale(${.5+.5*cb})`;
+  // CENA 3: chips de ação + menina se mexendo rápido
+  const pos=[[110,1080],[700,1180],[140,1380]];
+  for(let i=0;i<3;i++){const el=$('ch'+i);const k=back(p(t,9.3+i*.7,9.7+i*.7));el.style.left=pos[i][0]+'px';el.style.top=pos[i][1]+'px';
+    el.style.opacity=p(t,9.3+i*.7,9.5+i*.7)*(1-p(t,12.8,13.2));el.style.transform=`scale(${.4+.6*k})`;}
+  const busy=p(t,9.2,9.6)*(1-p(t,12.6,13));
+  $('girl').style.transform+=` translateX(${Math.sin(t*12)*10*busy}px) rotate(${Math.sin(t*12)*2*busy}deg)`;
+  $('gm').setAttribute('d',`M178 290 q22 ${14-10*busy} 44 0`);
+  // CENA 4: sofá + lista que não acaba
+  const so=eo(p(t,14.0,14.6))*(1-aout);$('sofa').setAttribute('opacity',so);
+  for(let i=0;i<todos.length;i++){const el=$('td'+i);const k=eo(p(t,14.4+i*.55,14.7+i*.55));el.style.opacity=k*(1-p(t,18.0,18.4));el.style.transform=`translateX(${(1-k)*60}px)`;}
+  $('todo').style.left='700px';$('todo').style.whiteSpace='nowrap';$('todo').style.fontSize='34px';$('t4').style.top='480px';
+  // CENA 5: sinais
+  for(let i=0;i<3;i++){const el=$('s'+i);if(!el)continue;const k=eo(p(t,19.4+i*2.6,19.9+i*2.6));el.style.opacity=k;el.style.transform=`translateX(${(1-k)*80}px)`;}
+  $("adult").style.opacity=aop*(1-p(t,18.2,18.7));
+  // CENA 6: fundo verde, "eu"
+  const f=eio(p(t,28.4,29.0));$('bg').style.opacity=f;
+  document.querySelectorAll('.txt').forEach(el=>{el.style.color=f>.5?'#F3F0E7':''});
+  const ek=back(p(t,29.3,29.8));$('eu').style.opacity=p(t,29.3,29.5);$('eu').style.transform=`scale(${(.5+.5*ek)*(1+.04*Math.sin(t*4)*p(t,30,30.5))})`;
+  $('sig').style.opacity=p(t,30.4,30.9);
+}
+window.render=render;window.END=END;
+document.fonts.ready.then(()=>{window.ready=true});
+</script></body></html>
