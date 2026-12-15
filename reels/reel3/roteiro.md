@@ -6,3 +6,5 @@ Cenas: pedido "Pode me ajudar no sábado?" e nó dourado na garganta · olhar ba
 Legenda: O nó na garganta costuma chegar antes do sim que você não queria dar. Ele não está ali para te atrapalhar. Ele está tentando te mostrar onde você se deixa de lado. Hoje o convite é só perceber. Três respirações antes de responder. Só isso. Salva este vídeo para quando o nó aparecer.
 
 STATUS: APROVADO por Mônica em 15/12/2026.
+
+Versão com trilha própria (composta por código, original, sem direitos de terceiros): reel3-no-na-garganta-com-trilha.mp4. Gerar de novo: python3 fonte/trilha.py trilha.wav
