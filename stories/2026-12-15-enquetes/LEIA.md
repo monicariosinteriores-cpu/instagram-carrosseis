@@ -1,4 +1,4 @@
-# Stories 15/12/2026 · Semana 1 · Enquetes (P&B)
+# Stories 15/12/2026 · Semana 1 · Enquetes (cores da marca)
 1. Você já disse sim querendo dizer não. / E sabia, na hora, que ia pesar depois.
 2. Você entende de onde vem o que te machuca e mesmo assim repete?  → ENQUETE no app: "Sim, e isso me cansa" / "Às vezes"
 3. Você é a pessoa que resolve tudo e descansa por último?  → ENQUETE no app: "Sou eu" / "Às vezes"
